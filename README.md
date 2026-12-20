@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/tokuhirom/Module-Spy.svg?branch=master)](https://travis-ci.org/tokuhirom/Module-Spy)
+[![Actions Status](https://github.com/tokuhirom/Module-Spy/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/tokuhirom/Module-Spy/actions?workflow=ci)
 # NAME
 
 Module::Spy - Spy for Perl5
