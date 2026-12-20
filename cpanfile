@@ -1,4 +1,4 @@
-requires 'perl', '5.008001';
+requires 'perl', '5.024';
 requires 'parent';
 requires 'Class::Load';
 requires 'Scalar::Util';
