@@ -1,2 +1,2 @@
 name = "Module-Spy"
-badges = ["travis"]
+badges = ["github-actions/ci.yml"]
